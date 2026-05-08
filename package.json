@@ -1,0 +1,27 @@
+{
+  "name": "focus-guard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File scripts/dev-web.ps1",
+    "build": "powershell -ExecutionPolicy Bypass -File scripts/build-web.ps1",
+    "preview": "vite preview",
+    "tauri": "powershell -ExecutionPolicy Bypass -File scripts/tauri.ps1"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.0",
+    "@tauri-apps/plugin-autostart": "^2.5.1",
+    "@tauri-apps/plugin-updater": "^2.10.1",
+    "lucide-react": "^0.513.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.8.0"
+  }
+}

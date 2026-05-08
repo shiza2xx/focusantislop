@@ -1,0 +1,8 @@
+[package]
+name = "html5ever"
+version = "0.29.1"
+edition = "2021"
+
+[lib]
+name = "html5ever"
+path = "lib.rs"
